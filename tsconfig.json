@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "compositions": ["../sds/src/ui/compositions"],
+      "compositions/*": ["../sds/src/ui/compositions/*"],
+      "data": ["../sds/src/data"],
+      "data/*": ["../sds/src/data/*"],
+      "hooks": ["../sds/src/ui/hooks"],
+      "hooks/*": ["../sds/src/ui/hooks/*"],
+      "icons": ["../sds/src/ui/icons"],
+      "icons/*": ["../sds/src/ui/icons/*"],
+      "images": ["../sds/src/ui/images"],
+      "images/*": ["../sds/src/ui/images/*"],
+      "layout": ["../sds/src/ui/layout"],
+      "layout/*": ["../sds/src/ui/layout/*"],
+      "primitives": ["../sds/src/ui/primitives"],
+      "primitives/*": ["../sds/src/ui/primitives/*"],
+      "utils": ["../sds/src/ui/utils"],
+      "utils/*": ["../sds/src/ui/utils/*"]
+    }
+  },
+  "include": ["src", "../sds/src/index.d.ts"]
+}

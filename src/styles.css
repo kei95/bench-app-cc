@@ -1,0 +1,14 @@
+.metric-panel {
+  display: grid;
+  gap: var(--sds-size-space-200);
+  min-width: 12rem;
+  padding: var(--sds-size-space-600);
+  border: var(--sds-size-stroke-border) solid var(--sds-color-border-default-default);
+  border-radius: var(--sds-size-radius-200);
+  background: var(--sds-color-background-default-default);
+}
+
+.metric-panel strong {
+  color: var(--sds-color-text-default-default);
+  font: var(--sds-font-title-page);
+}
